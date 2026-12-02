@@ -14,9 +14,11 @@ gsap.to('.card', {
 })
 
 
-gsap.to('.card ', {
-  boxShadow: '0 20px 50px rgba(29, 209, 161, 0.6)',
-  repeat: -1,
-  yoyo: true,
-  duration: 2
-})
+
+//gsap.to('.circle, #sqaure, .triagle', {})
+
+//gsap.to('.circle', {})
+//gsap.to('#square', {})
+
+//gsap.to('.card .title', {})
+//gsap.to('.card description', {})
