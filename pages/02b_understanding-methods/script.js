@@ -14,7 +14,8 @@ const animation = gsap.to('.box', {
   rotation: 360,
   borderRadius: '50%',
   duration: 3,
-  scale: 1.2
+  scale: 1.2,
+  ease: 'power1.in'
 })
 
 

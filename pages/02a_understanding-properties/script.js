@@ -1,7 +1,6 @@
 import gsap from 'gsap';
 
 gsap.to('.box', {
-  opacity: 1,
   rotation: 360,
   background: 'linear-gradient(135deg, #4f772d, #ecf39e)',
   borderRadius: '50%',
