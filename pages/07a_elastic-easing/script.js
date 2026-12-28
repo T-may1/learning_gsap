@@ -1,3 +1,6 @@
+import gsap from 'gsap';
+
+
 // Select the "Repeat" button
 const repeat = document.querySelector(".repeat");
 
@@ -41,12 +44,25 @@ function renderChart() {
     label.className = "label";
     label.textContent = item.label;
 
+    const value = document.createElement("div");
+    value.className = "value";
+    value.textContent = item.value;
+
     // Assemble the components
     wrapper.appendChild(bar);
     wrapper.appendChild(label);
+    wrapper.appendChild(value);
     chart.appendChild(wrapper);
 
-    // 👇 This is where GSAP animation will go later
+    gsap.to(bar, {
+      scaleY: 1,
+      duration: 2,
+      ease: 'elastic.out(1, 1.25)',
+      delay: i * 0.1,
+
+    })
+
+
   });
 }
 

@@ -34,6 +34,12 @@
   font-size: 14px;
   color: #2d3436;
 }
+.value {
+  width: 100%;
+  padding-right: 10px;
+  font-size: 14px;
+  color: #2d3436;
+}
 
 .bar-wrapper {
   position: absolute;
