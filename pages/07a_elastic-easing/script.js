@@ -61,7 +61,29 @@ function renderChart() {
       delay: i * 0.1,
 
     })
+    gsap.to(value, {
+      scaleY: 1,
+      duration: 2,
+      y: -3.5 * item.value,
+      ease: 'elastic.out(1, 1.25)',
+      delay: i * 0.1,
+    })
 
+    const counter = { value: 0 };
+
+    gsap.fromTo(counter,
+      { val: 0 },
+      {
+        val: item.value,
+        ease: 'sine.inOut',
+        duration: 1.2,
+        delay: i * 0.1,
+        onUpdate: () => {
+          value.textContent = Math.round(counter.val);
+        }
+      },
+
+    );
 
   });
 }
